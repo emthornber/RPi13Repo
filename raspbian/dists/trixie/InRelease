@@ -5,38 +5,38 @@ Origin: emthornber.github.io/RPi13Repo
 Label: MERG Debian 13 Packages
 Suite: stable
 Codename: trixie
-Date: Wed, 27 May 2026 13:21:19 UTC
+Date: Tue, 15 Dec 2026 13:32:20 UTC
 Architectures: armhf arm64
 Components: main
 Description: Apt repository for MERG debian trixie packages
 MD5Sum:
- f38d360c00a8c1b96946a30ac74de31e 1718 main/binary-armhf/Packages
- 9a0a946b236360cc4a397ee3c345c347 872 main/binary-armhf/Packages.gz
+ 4ba05a9e77c170c5854859cf8807f1aa 1718 main/binary-armhf/Packages
+ b6bab5c3336ef0620af86068d68f8994 871 main/binary-armhf/Packages.gz
  ea2a8a0546f41422d83d3465a547dfe2 182 main/binary-armhf/Release
- c2423a51f2ad33d970f45b1e52643d2c 1718 main/binary-arm64/Packages
- 8c53043d5e2add2bc38ec1f9e6eea9fe 872 main/binary-arm64/Packages.gz
+ 44c02b257203479a76214117c3abd366 1718 main/binary-arm64/Packages
+ 1e7f5d796c444bb1ea53b9f3a73470a6 874 main/binary-arm64/Packages.gz
  4940a9537ad4a463882938bfc70b9a62 182 main/binary-arm64/Release
  47a50f36f9f32460f7fe91e84c28295a 3181 main/Contents-armhf
  d6cc3fd3dfab5d06275284c997f4b666 498 main/Contents-armhf.gz
  47a50f36f9f32460f7fe91e84c28295a 3181 main/Contents-arm64
  d6cc3fd3dfab5d06275284c997f4b666 498 main/Contents-arm64.gz
 SHA1:
- 6b1a5a3e644b52e6f58abd7c0e63e40550729d34 1718 main/binary-armhf/Packages
- 5581f9ec9f3e949cb232018f6f2df12b71fc9de1 872 main/binary-armhf/Packages.gz
+ 3ceb1fd3560ac7d8d2b57a2ac7a2c6a17758e7b1 1718 main/binary-armhf/Packages
+ c7173a5763a8b34d832aee728ca2e37acf520652 871 main/binary-armhf/Packages.gz
  601be52d77c262bb709db78b6671141639ae9b5c 182 main/binary-armhf/Release
- 747de6a400a2e5cb81a24824116811bcda60cb10 1718 main/binary-arm64/Packages
- 4ce968cc2e582d5db21da622ba9fdb2ef37105e3 872 main/binary-arm64/Packages.gz
+ 02ca468733a9f844c23481147b99b490386b4152 1718 main/binary-arm64/Packages
+ 216d81ad7d36a543587c75b35633eb20bc891362 874 main/binary-arm64/Packages.gz
  ba0f91abc55e4f7ecf53944dfc8328d961bfa777 182 main/binary-arm64/Release
  a2bd0665e7da8c32879acb611c885e807dbdf990 3181 main/Contents-armhf
  cf4e0d848429c741e6d04e8e998c8f159b8dae37 498 main/Contents-armhf.gz
  a2bd0665e7da8c32879acb611c885e807dbdf990 3181 main/Contents-arm64
  cf4e0d848429c741e6d04e8e998c8f159b8dae37 498 main/Contents-arm64.gz
 SHA256:
- b379e37da13c922acfb1e15efa8e9d611558e156402132a7c4d391f386cea404 1718 main/binary-armhf/Packages
- 42a3262490dcd9dae32d96d051d9e31da83654a1fc08e2be95392c97e96f60db 872 main/binary-armhf/Packages.gz
+ cac18f3b29a11883c3dd8617d461bc9970d3937fb5265b624b635e66b4ed8c61 1718 main/binary-armhf/Packages
+ 9c0cb8f949310104aed9c5230d738a5e440621c2d6d1e595120e393cd71dd833 871 main/binary-armhf/Packages.gz
  285d4efb3a6da3a387f2edfbaa57e202d74a91d046aaf1be8f2b65e581d20081 182 main/binary-armhf/Release
- 41c82e8dfd48b69bf074499e4bfa5ef49690ee3041f176003ee416075c484376 1718 main/binary-arm64/Packages
- 78de2e0701724e28159807e57de23ce473303ddc56482b168c0bc818973b5451 872 main/binary-arm64/Packages.gz
+ 2e3a06dfe5b0880eab2216d6658167f444ce4795ef175b1f13d63dd9addcc939 1718 main/binary-arm64/Packages
+ 85d04a4467dac33c121aaffd9eb34014a543453242bafd188045c9bf5e5dbff2 874 main/binary-arm64/Packages.gz
  f49a9be03dfd92bc6e7efb00be92dff8c3ef54e49555b2c7cabdc4a3cdaea635 182 main/binary-arm64/Release
  b7dca6e641e6c71646beba8658d261b27d764669cdbad5725e8ca07d5d452ba2 3181 main/Contents-armhf
  0cd575a925dd7b8e67ca17fb63983c2744a597e698e4c86c30e4e260188c738b 498 main/Contents-armhf.gz
@@ -44,8 +44,8 @@ SHA256:
  0cd575a925dd7b8e67ca17fb63983c2744a597e698e4c86c30e4e260188c738b 498 main/Contents-arm64.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSblzEqoZy4tBcnQZqHKcMmGmLv+AUCahbv0AAKCRCHKcMmGmLv
-+HN2AQDyvDOTI3wN8+V3PF9V5HYQrzx1ZeJuU2290hKD4dxRmwD6ApVMqBaFKBca
-NH3RG83KFZW5+OnlpqSkuUXe8AJUPw8=
-=22HK
+iHUEARYKAB0WIQSblzEqoZy4tBcnQZqHKcMmGmLv+AUCayFBZQAKCRCHKcMmGmLv
++Ou0AQCCQrENQedyabOs6IDmLlvgB/2h3Dh5X9eKdH41sZU3vwD/Wr3S9vgMszTS
+vRlmrWy9sfhlJJ7gW+5CEThZAHbXUQ0=
+=WeHm
 -----END PGP SIGNATURE-----

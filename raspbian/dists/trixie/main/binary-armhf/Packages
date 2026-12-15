@@ -1,14 +1,14 @@
 Package: autowap
-Version: 2.0.0
+Version: 2.0.1
 Maintainer: Enchanted Systems Limited
 Architecture: all
 Priority: optional
 Section: utils
-Filename: pool/main/a/autowap/autowap_2.0.0_all.deb
-Size: 4032
-SHA256: 9545cc3c42ab3de2d4b25f4900e744fd0ede4a38b8bf8489d1dddfa20bba4574
-SHA1: 6c90c8a104075af143a047cdbeee514690dab681
-MD5sum: 906193d8d87e13aca738de3b45779e47
+Filename: pool/main/a/autowap/autowap_2.0.1_all.deb
+Size: 4520
+SHA256: 54c8f5c37319e5d4bc2060c355604371ec8d64e11e052342023e8e2d16c281ee
+SHA1: dc9f8371e5b4ff6d507990c5755604b66685c083
+MD5sum: 55c9885405b219b4ab8596a6364cf99d
 Description: Create a WAP on a RPi if home WiFi is not available
  Copyright: 2024 merg.org.uk
  A service to set up a WAP if no configured WiFi routers can be found
@@ -16,32 +16,32 @@ Depends: network-manager, python3-libgpiod
 Conflicts: autohs
 
 Package: canpi-server
-Version: 2.0.1
+Version: 2.1.0
 Maintainer: Enchanted Systems Limited
 Architecture: armhf
 Priority: optional
 Section: utils
-Filename: pool/main/c/canpi-server/canpi-server_2.0.1_armhf.deb
-Size: 112204
-SHA256: 7e52a42bf70e2f6104018d1e94a291c4e2233fa7ef551988839bb8a6731439f8
-SHA1: caa7b010253f0e2c517c367465b2b43b79dde8fa
-MD5sum: 8225d34fd736ab4a726f5872b3c02d10
+Filename: pool/main/c/canpi-server/canpi-server_2.1.0_armhf.deb
+Size: 115260
+SHA256: aeabc49b1be5d7d0c9e94f5d6a13a870aec9ba8a02a2f8ed384f3bba6e9f3364
+SHA1: 6ccfdb237f923e83d8f4d2901743af8df6b358b5
+MD5sum: 8c9323b6169fdbc0a4acb55012478714
 Description: Interface to MERG CBUS via CANPiCAP
  Copyright: 2024 MERG
  Interfaces MERG-CANBUS protocol with JMRI Engine Driver application.
 Depends: avahi-daemon, avahi-utils, debconf, can-utils, liblog4cpp5v5, libgpiod3
 
 Package: canpi-web-app-ssr
-Version: 0.2.2
+Version: 0.2.3
 Maintainer: Enchanted Systems Limited
 Architecture: armhf
 Priority: optional
 Section: utils
-Filename: pool/main/c/canpi-web-app-ssr/canpi-web-app-ssr_0.2.2_armhf.deb
-Size: 2977036
-SHA256: 97308198355d09b7f512cbba0e42dce3c9b7ba699b0547b9d49c746d68c86566
-SHA1: ebe69b524605194dcedae504496714b8c6e0cc17
-MD5sum: 4580ac68a6c97f67b0771cc467342529
+Filename: pool/main/c/canpi-web-app-ssr/canpi-web-app-ssr_0.2.3_armhf.deb
+Size: 2962232
+SHA256: a3b6eb6da376d90b1d4919130989f58bcce2b5d1c8db43c0f8602254a9e9b1ad
+SHA1: ce5d82a8795d246d5cc152a7fb7d2f58c1144437
+MD5sum: f9ebdc4910a0980b7c5bdd6bb8646a4e
 Description: Maintain Hotspot and CanPi configurations
  Copyright: 2024-2025 MERG
  Web Application for the maintenance of Hotspot and CanPi configurations
