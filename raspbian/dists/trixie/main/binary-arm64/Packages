@@ -1,14 +1,14 @@
 Package: autowap
-Version: 2.0.1
+Version: 2.0.2
 Maintainer: Enchanted Systems Limited
 Architecture: all
 Priority: optional
 Section: utils
-Filename: pool/main/a/autowap/autowap_2.0.1_all.deb
+Filename: pool/main/a/autowap/autowap_2.0.2_all.deb
 Size: 4520
-SHA256: 54c8f5c37319e5d4bc2060c355604371ec8d64e11e052342023e8e2d16c281ee
-SHA1: dc9f8371e5b4ff6d507990c5755604b66685c083
-MD5sum: 55c9885405b219b4ab8596a6364cf99d
+SHA256: 26fb0d3c9ce38ab0f5dd470745c442b356329c30036fb0995de288370bb613d9
+SHA1: f58ea826e94db98e323f752c21d22c341ca6b804
+MD5sum: 3984ff755ea237f607818f2d83f23031
 Description: Create a WAP on a RPi if home WiFi is not available
  Copyright: 2024 merg.org.uk
  A service to set up a WAP if no configured WiFi routers can be found
